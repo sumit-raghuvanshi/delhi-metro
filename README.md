@@ -6,7 +6,7 @@ Interactive Delhi Metro route planner and live network tracker for Delhi NCR.
 
 ## Live site
 
-- GitHub Pages: [https://sumit-raghuvanshi.github.io/delhi-metro/](https://sumit-raghuvanshi.github.io/delhi-metro/)
+- Live app: [Open Delhi Metro Tracker](https://sumit-raghuvanshi.github.io/delhi-metro/)
 
 ## Features
 
